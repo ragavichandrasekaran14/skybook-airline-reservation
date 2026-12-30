@@ -1,34 +1,146 @@
-# SKYBOOK
+# ✈️ SkyBook – Airline Flight Reservation System
 
-Full Stack Airline Flight Reservation System built with **Java 21 + Spring Boot**, **MySQL**, and **React + Vite**.
+A full-stack airline flight reservation platform built using **Java 21, Spring Boot, MySQL, React, and Vite**. SkyBook provides a complete flight booking experience with secure authentication, interactive seat selection, booking management, payment simulation, and administrative controls.
 
-## Project Structure
+## 🚀 Tech Stack
 
-- `filght/` — Spring Boot backend (`com.example.filght` with `bean/`, `controller/`, `dao/`, `service/`, `dto/`, `config/`, `security/`, `exception/`)
-- `frontend/` — React + Vite + Axios frontend
+| Layer | Technologies |
+|---|---|
+| Backend | Java 21, Spring Boot |
+| Frontend | React, Vite, Axios |
+| Database | MySQL |
+| Authentication | JWT, Role-Based Authorization |
+| Build Tool | Maven |
 
-## Features
+## ✨ Features
 
-- JWT Authentication & Role-Based Authorization (`USER`, `ADMIN`)
-- User Registration, Login, Profile Management, and Password Change
-- Flight Search, Multi-Criteria Filtering, and Sorting
-- Interactive 6-Column Cabin Seat Selection with Pessimistic & Optimistic Locking
-- Transactional Flight Booking, Unique PNR Generation, Payment Simulation, and Printable E-Tickets
-- Booking History & Transactional Cancellations with Refund Calculation
-- Admin Dashboard, Manage Flights, Manage Users, and Manage Bookings
+### 👤 User Management
+- User registration and login
+- JWT-based authentication
+- Role-based authorization (USER / ADMIN)
+- Profile management
+- Password change functionality
 
-## Local Setup
+### ✈️ Flight Management
+- Search available flights
+- Multi-criteria filtering
+- Flight sorting
+- Admin flight management
 
-1. Create MySQL database `skybook_db` (or let Spring Boot auto-create it).
-2. Configure `MYSQL_PASSWORD` environment variable (or create `filght/src/main/resources/application-local.properties` with `spring.datasource.password=<your_password>`).
-3. Run Backend:
-   ```powershell
-   cd filght
-   ./mvnw.cmd spring-boot:run
-   ```
-4. Run Frontend:
-   ```powershell
-   cd frontend
-   npm install
-   npm run dev
-   ```
+### 💺 Seat Selection & Booking
+- Interactive 6-column cabin seat layout
+- Pessimistic and optimistic locking
+- Transactional booking process
+- Unique PNR generation
+- Payment simulation
+- Printable e-tickets
+
+### 📋 Booking Management
+- Booking history
+- Booking cancellation
+- Refund calculation
+- Transactional cancellation handling
+
+### 🛠️ Admin Dashboard
+- Manage flights
+- Manage users
+- Manage bookings
+- Administrative dashboard
+
+## 📁 Project Structure
+
+```text
+SKYBOOK-main/
+│
+├── filght/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/example/filght/
+│   │   │   │   ├── bean/
+│   │   │   │   ├── controller/
+│   │   │   │   ├── dao/
+│   │   │   │   ├── service/
+│   │   │   │   ├── dto/
+│   │   │   │   ├── config/
+│   │   │   │   ├── security/
+│   │   │   │   └── exception/
+│   │   │   └── resources/
+│   │   └── test/
+│   ├── pom.xml
+│   └── mvnw.cmd
+│
+└── frontend/
+    ├── src/
+    │   ├── api/
+    │   ├── components/
+    │   ├── context/
+    │   ├── pages/
+    │   └── utils/
+    ├── package.json
+    └── vite.config.js
+```
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Java 21
+- Node.js and npm
+- MySQL
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ragavichandrasekaran14/skybook-airline-reservation.git
+cd skybook-airline-reservation
+```
+
+### 2. Configure MySQL
+
+Create the database:
+
+```sql
+CREATE DATABASE skybook_db;
+```
+
+Configure your database credentials using the environment variables and settings expected by the backend's `application.properties`.
+
+Set your MySQL password as `MYSQL_PASSWORD`. Never commit actual database passwords or JWT secrets.
+
+### 3. Run the Backend
+
+Open a terminal:
+
+```bash
+cd SKYBOOK-main/filght
+.\mvnw.cmd spring-boot:run
+```
+
+### 4. Run the Frontend
+
+Open another terminal:
+
+```bash
+cd SKYBOOK-main/frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🔐 Security
+
+- JWT-based authentication
+- Role-based access control
+- Secure password handling
+- Protected application routes
+- Environment-based configuration for sensitive credentials
+
+## 🎯 Project Objective
+
+SkyBook aims to provide a structured and user-friendly airline reservation experience by integrating modern frontend development, secure backend architecture, relational database management, and reliable booking transactions.
+
+---
+
+**Developed with Java, Spring Boot, React, and MySQL.**
